@@ -3,3 +3,7 @@ __pycache__/
 *.o
 *.log
 demo/
+storage_server
+naming_server
+client
+ss*/
